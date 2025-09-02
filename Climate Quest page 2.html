@@ -1,0 +1,85 @@
+ 
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Climate Quest</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: #e0f7fa; /* Replace with Mario’s art later */
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: #0077b6;
+      text-shadow: 0 0 10px #90e0ef;
+      margin-bottom: 40px;
+      animation: pulse 3s infinite;
+      position: absolute;
+      top: 5%;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.03); }
+      100% { transform: scale(1); }
+    }
+
+    .continent {
+      position: absolute;
+      font-size: 1.5rem;
+      padding: 10px 20px;
+      color: white;
+      background: #48cae4;
+      border-radius: 30px;
+      text-decoration: none;
+      box-shadow: 0 0 10px #48cae4;
+      transition: transform 0.2s, box-shadow 0.2s;
+      animation: drift 40s ease-in-out infinite alternate;
+    }
+
+    .continent:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 20px #00b4d8;
+    }
+
+    /* Gentle drifting */
+    @keyframes drift {
+      0%   { transform: translate(0, 0); }
+      50%  { transform: translate(30px, -20px); }
+      100% { transform: translate(0, 0); }
+    }
+
+    /* Different speeds so they don’t all move together */
+    .asia { top: 20%; left: 20%; animation-duration: 42s; }
+    .africa { top: 50%; left: 10%; animation-duration: 48s; }
+    .antarctica { bottom: 10%; left: 40%; animation-duration: 52s; }
+    .europe { top: 30%; right: 20%; animation-duration: 46s; }
+    .north-america { top: 40%; left: 50%; animation-duration: 50s; }
+    .south-america { bottom: 20%; right: 30%; animation-duration: 44s; }
+    .australia { bottom: 15%; right: 10%; animation-duration: 54s; }
+  </style>
+</head>
+<body>
+  <h1>The Earth is calling. Where will you start?…</h1>
+
+  <!-- Clickable continents -->
+  <a href="asia.html" class="continent asia">Asia</a>
+  <a href="africa.html" class="continent africa">Africa</a>
+  <a href="antarctica.html" class="continent antarctica">Antarctica</a>
+  <a href="europe.html" class="continent europe">Europe</a>
+  <a href="north-america.html" class="continent north-america">North America</a>
+  <a href="south-america.html" class="continent south-america">South America</a>
+  <a href="australia.html" class="continent australia">Australia</a>
+</body>
+</html>
